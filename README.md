@@ -1,22 +1,28 @@
-# Arthur (Artie) Bowman
+# Artie Bowman
 
 [![Course page](https://img.shields.io/badge/Course_page-artiebowman.github.io-0F766E?style=for-the-badge)](https://artiebowman.github.io/GVSU-CIS641-Bowman/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-artiebowman.com-0F766E?style=for-the-badge)](https://artiebowman.com)
 [![Term project](https://img.shields.io/badge/Term_project-GVSU--CIS641--PersonaSync-0F766E?style=for-the-badge)](https://github.com/artiebowman/GVSU-CIS641-PersonaSync)
 
-- Building [PersonaSync™](https://personasync.dev), a portable context layer so your persona and goals travel with you across AI tools instead of being re-explained every time you switch
-- Weekly [Disney Lorcana](https://www.disneylorcana.com) player at my local game store; on the side I'm running an [independent research project](https://artiebowman.com/research) on trading-card valuation models
-- Most interested in computer vision: how machines see, and what useful things get built once they can. After ten years behind a camera it is the part of AI that feels like home
-- Evening reader of manhua and manhwa
+- I'm building [PersonaSync™](https://personasync.dev), an app that lets a user set up their persona and their context once and carry them into the AI tools they use.
+- I play [Disney Lorcana](https://www.disneylorcana.com), a trading card game, weekly at my local game store. I also run an [independent research project](https://artiebowman.com/research) on trading-card valuation models.
+- I'm most interested in computer vision: how machines see, and what useful things can be built once they can. I have an extensive background behind a camera, so this is the part of AI that fits me best.
+- In the evenings, I read manhua and manhwa, which are Chinese and Korean comics.
 
 ## Technical Background
 
-I came into computing sideways. My undergrad and about ten years of work were in film, video, marketing, and art, not CS. I'm now in my third semester of the M.S. in Artificial Intelligence at Grand Valley State University, taking Applied Computer Vision and AR/VR Design alongside this course.
+I came to computing from film and media. My undergrad and my work background were in film, video, marketing and art. I'm now in my third semester of the M.S. in Artificial Intelligence at Grand Valley State University, taking Applied Computer Vision and AR/VR Design (augmented and virtual reality) alongside this course.
 
-Most of my programming is Python: PyTorch and scikit-learn for coursework and research, FastMCP for building Model Context Protocol tools, and Gradio/Hugging Face Spaces for demos. I've shipped a working web app for PersonaSync with a scoring engine and a set of MCP read tools, and I use git daily. I'm comfortable in the terminal, VS Code, and with AI-assisted development workflows. I'm currently picking up C# for AR/VR work in Unity.
+Most of my programming is Python, with PyTorch and scikit-learn for coursework and research. I've built Model Context Protocol tools, which connect AI assistants to other apps. I use git for my course and project work. I'm comfortable in the terminal and VS Code, and I'm learning C# for AR/VR work in Unity. I also built the online demo of PersonaSync, which scores a user's progress toward their goals.
 
-Favorite meme: [link](https://knowyourmeme.com/memes/he-man-sings-heyyeyaaeyaaaeyaeyaa)
+My favorite meme is [He-Man singing "What's Up"](https://knowyourmeme.com/memes/he-man-sings-heyyeyaaeyaaaeyaeyaa).
+
+## Term Project
+
+My CIS 641 term project is PersonaSync. Its [course repository](https://github.com/artiebowman/GVSU-CIS641-PersonaSync) holds the final requirements, the slides and the diagrams.
+
+The online demo is live at [app.personasync.dev](https://app.personasync.dev). Open it in a desktop web browser (tested in Google Chrome). There's nothing to install. It's a shared demo with sample goals, so please don't enter real details about yourself. The course repository's [README](https://github.com/artiebowman/GVSU-CIS641-PersonaSync#how-to-use-it) walks through how to use it. PersonaSync runs as a hosted web app, deployed from a private repository.
 
 ## License
 
-This repository is under the MIT License (see LICENSE). The license covers the course materials only and doesn't grant any rights to the PersonaSync™ name, logo or other brand assets.
+PersonaSync™ is a product in development. © 2026 Artie Bowman. All rights reserved, including the PersonaSync name and mark. See [LICENSE](LICENSE).
